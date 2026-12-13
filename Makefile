@@ -9,9 +9,25 @@ demo: demo.c $(COMMON) solver.h
 test_solver: test.c $(COMMON) solver.h
 	$(CC) $(CFLAGS) -o $@ test.c $(COMMON) $(LDLIBS)
 
+benchmark_runner: benchmark.c $(COMMON) solver.h
+	$(CC) $(CFLAGS) -o $@ benchmark.c $(COMMON) $(LDLIBS)
+
 .PHONY: test clean
-test: test_solver
+test: test_solver benchmark_runner
 	./test_solver
+	@tmp=$$(mktemp); trap 'rm -f "$$tmp"' EXIT; \
+		./benchmark_runner --quick "$$tmp" && test "$$(wc -l < "$$tmp")" -eq 46
+
+benchmark-quick: benchmark_runner
+	./benchmark_runner --quick benchmark-quick.csv
+	python3 plot_benchmark.py benchmark-quick.csv benchmark-quick.svg
+
+benchmark: benchmark_runner
+	mkdir -p results
+	./benchmark_runner results/benchmark.csv
+	python3 plot_benchmark.py results/benchmark.csv results/benchmark.svg
 
 clean:
-	rm -f demo test_solver
+	rm -f demo test_solver benchmark_runner
+
+.PHONY: benchmark benchmark-quick

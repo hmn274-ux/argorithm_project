@@ -1,2 +1,5 @@
 /demo
 /test_solver
+/benchmark_runner
+/benchmark-quick.csv
+/benchmark-quick.svg
