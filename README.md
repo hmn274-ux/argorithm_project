@@ -21,7 +21,9 @@ make benchmark-quick
 make benchmark
 ```
 
-`make benchmark-quick`은 n=50, α=2 한 조건으로 빠르게 확인해 `benchmark-quick.csv`와 `benchmark-quick.svg`를 만든다. 시드 1~5, 시드당 3회, 알고리즘 3개를 실행하므로 헤더를 제외해 45행이다. `make benchmark`는 n=50, 100, 300, 1000과 α=1.1, 2, 5 전체 조합을 실행하고 `results/benchmark.csv`(헤더 제외 540행)와 `results/benchmark.svg`를 저장한다. SVG는 표준 라이브러리만 사용하는 Python 스크립트로 생성하며 성공 측정의 중앙값을 로그 y축에 표시한다.
+`make benchmark-quick`은 n=50, α=2 한 조건으로 빠르게 확인해 `benchmark-quick.csv`와 `benchmark-quick.svg`를 만든다. 시드 1~5, 시드당 3회, 알고리즘 3개를 실행하므로 헤더를 제외해 45행이다. `make benchmark`는 n=50, 100, 300, 1000과 α=1.1, 2, 5 전체 조합을 실행하고 `results/benchmark.csv`(헤더 제외 540행), `results/summary.csv`, `results/benchmark.svg`, `results/iterations_by_alpha.svg`를 저장한다. SVG 및 요약 CSV는 Python 표준 라이브러리만 사용한다.
+
+원본 CSV가 이미 있을 때는 `make benchmark-report`를 실행하면 솔버를 다시 돌리지 않고 동일한 표와 그래프를 재생성한다. 분석기는 540개 조건 키의 중복, 누락, 예상 외 행과 열 형식을 확인하고 실패를 따로 집계한다. 시간 대표값은 seed별 3회 측정 중앙값을 구한 뒤 5개 seed 중앙값의 중앙값으로 계산하며, 실패 측정도 실행 시간 집계에 포함한다. 반복 수와 오차/잔차 대표값은 성공한 측정만 사용한다. 요약표에는 성공·실패 수와 값이 있는 seed 수도 포함한다.
 
 각 (n, α, seed)에서 `generate_system`을 한 번 호출해 만든 같은 A, b를 세 알고리즘과 모든 반복에 재사용한다. 단일 스레드, Makefile의 동일한 C17 컴파일 옵션으로 실행한다. `CLOCK_MONOTONIC` 구간에는 `solve` 호출만 포함되며, solve 내부의 작업 메모리 준비와 수렴 검사는 포함된다. 입력 생성, CSV 출력, 사후 오차 및 잔차 계산은 측정 구간 밖이다. 반복법은 상대 잔차 허용값 1e-8, 최대 10000회로 실행한다.
 
@@ -34,6 +36,7 @@ CSV 열은 `n, alpha, seed, repeat, method, time_ms, status, iterations, relativ
 - system.c의 generate_system은 동일한 시드와 크기에 같은 비대각 원소를 생성한다. 대각 원소는 α × 해당 행의 비대각 원소 절댓값 합 + 1이다. 정답 벡터는 +1, −1을 번갈아 사용하고 b=Ax*를 계산한다.
 - 상대 잔차는 ‖Ax−b‖∞/‖b‖∞, 상대 해 오차는 ‖x−x*‖∞/‖x*‖∞이다. 분모가 0이면 분자도 0인 경우 0, 그 외에는 무한대로 기록한다.
 - 정식 측정 조건은 n=50, 100, 300, 1000, α=1.1, 2, 5, 조건당 시드 5개와 시드별 3회 측정이다. 반복 한도는 10000회이다.
+- 현재 Codespaces 실행 환경과 실제 실험 순서 및 결과 집계는 [results/environment.txt](results/environment.txt)에 기록한다.
 
 ## AI 활용 기록
 

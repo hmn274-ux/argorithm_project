@@ -1,0 +1,20 @@
+Benchmark execution environment
+Recorded: 2026-12-13
+
+Compiler: cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Build tool: GNU Make 4.3
+Compiler options: -std=c17 -O2 -Wall -Wextra -Wpedantic
+Platform: Linux 6.8.0-1070-azure x86_64
+CPU model: AMD EPYC 7763 64-Core Processor
+Logical CPUs reported to the Codespace: 2
+Threads per core: 2
+Cores per socket: 1
+
+Commands executed in this Codespace, in order:
+1. make test
+2. make benchmark-quick
+3. make benchmark
+
+The test target passed. The quick CSV contained 45 data rows. The full CSV
+contained 540 unique rows and all 540 solver calls reported status=solved.
+Timing used a single process and CLOCK_MONOTONIC around solve only.

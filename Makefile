@@ -25,9 +25,13 @@ benchmark-quick: benchmark_runner
 benchmark: benchmark_runner
 	mkdir -p results
 	./benchmark_runner results/benchmark.csv
-	python3 plot_benchmark.py results/benchmark.csv results/benchmark.svg
+	python3 analyze_benchmark.py results/benchmark.csv results
+
+.PHONY: benchmark-report
+benchmark-report:
+	python3 analyze_benchmark.py results/benchmark.csv results
 
 clean:
 	rm -f demo test_solver benchmark_runner
 
-.PHONY: benchmark benchmark-quick
+.PHONY: benchmark benchmark-quick benchmark-report clean test

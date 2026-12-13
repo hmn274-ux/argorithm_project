@@ -1,71 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="680" viewBox="0 0 1400 680">
 <rect width="100%" height="100%" fill="white"/>
-<text x="600" y="34" text-anchor="middle" font-size="22" font-family="sans-serif">Median solve time by matrix size and alpha</text>
-<path d="M 90 474.2 H 1160" stroke="#ddd"/>
-<text x="80" y="479.2" text-anchor="end" font-size="12" font-family="sans-serif">10^-1 ms</text>
-<path d="M 90 347.1 H 1160" stroke="#ddd"/>
-<text x="80" y="352.1" text-anchor="end" font-size="12" font-family="sans-serif">10^0 ms</text>
-<path d="M 90 220.0 H 1160" stroke="#ddd"/>
-<text x="80" y="225.0" text-anchor="end" font-size="12" font-family="sans-serif">10^1 ms</text>
-<path d="M 90 92.9 H 1160" stroke="#ddd"/>
-<text x="80" y="97.9" text-anchor="end" font-size="12" font-family="sans-serif">10^2 ms</text>
-<path d="M 90 70 V 535 H 1160" fill="none" stroke="#333"/>
-<text x="90.0" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=50, α=1.1</text>
-<text x="187.3" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=50, α=2</text>
-<text x="284.5" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=50, α=5</text>
-<text x="381.8" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=100, α=1.1</text>
-<text x="479.1" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=100, α=2</text>
-<text x="576.4" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=100, α=5</text>
-<text x="673.6" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=300, α=1.1</text>
-<text x="770.9" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=300, α=2</text>
-<text x="868.2" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=300, α=5</text>
-<text x="965.5" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=1000, α=1.1</text>
-<text x="1062.7" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=1000, α=2</text>
-<text x="1160.0" y="559" text-anchor="middle" font-size="11" font-family="sans-serif">n=1000, α=5</text>
-<polyline points="90.0,531.0 187.3,529.6 284.5,530.5 381.8,419.2 479.1,454.4 576.4,454.8 673.6,263.8 770.9,272.4 868.2,272.6 965.5,70.0 1062.7,72.0 1160.0,72.3" fill="none" stroke="#2563eb" stroke-width="2"/>
-<circle cx="90.0" cy="531.0" r="4" fill="#2563eb"/>
-<circle cx="187.3" cy="529.6" r="4" fill="#2563eb"/>
-<circle cx="284.5" cy="530.5" r="4" fill="#2563eb"/>
-<circle cx="381.8" cy="419.2" r="4" fill="#2563eb"/>
-<circle cx="479.1" cy="454.4" r="4" fill="#2563eb"/>
-<circle cx="576.4" cy="454.8" r="4" fill="#2563eb"/>
-<circle cx="673.6" cy="263.8" r="4" fill="#2563eb"/>
-<circle cx="770.9" cy="272.4" r="4" fill="#2563eb"/>
-<circle cx="868.2" cy="272.6" r="4" fill="#2563eb"/>
-<circle cx="965.5" cy="70.0" r="4" fill="#2563eb"/>
-<circle cx="1062.7" cy="72.0" r="4" fill="#2563eb"/>
-<circle cx="1160.0" cy="72.3" r="4" fill="#2563eb"/>
-<polyline points="90.0,498.8 187.3,510.3 284.5,525.5 381.8,429.1 479.1,467.2 576.4,475.1 673.6,336.6 770.9,343.9 868.2,354.4 965.5,209.1 1062.7,218.8 1160.0,229.9" fill="none" stroke="#dc2626" stroke-width="2"/>
-<circle cx="90.0" cy="498.8" r="4" fill="#dc2626"/>
-<circle cx="187.3" cy="510.3" r="4" fill="#dc2626"/>
-<circle cx="284.5" cy="525.5" r="4" fill="#dc2626"/>
-<circle cx="381.8" cy="429.1" r="4" fill="#dc2626"/>
-<circle cx="479.1" cy="467.2" r="4" fill="#dc2626"/>
-<circle cx="576.4" cy="475.1" r="4" fill="#dc2626"/>
-<circle cx="673.6" cy="336.6" r="4" fill="#dc2626"/>
-<circle cx="770.9" cy="343.9" r="4" fill="#dc2626"/>
-<circle cx="868.2" cy="354.4" r="4" fill="#dc2626"/>
-<circle cx="965.5" cy="209.1" r="4" fill="#dc2626"/>
-<circle cx="1062.7" cy="218.8" r="4" fill="#dc2626"/>
-<circle cx="1160.0" cy="229.9" r="4" fill="#dc2626"/>
-<polyline points="90.0,510.9 187.3,525.0 284.5,535.0 381.8,442.4 479.1,474.6 576.4,483.9 673.6,343.7 770.9,353.7 868.2,354.2 965.5,218.8 1062.7,218.9 1160.0,229.9" fill="none" stroke="#16a34a" stroke-width="2"/>
-<circle cx="90.0" cy="510.9" r="4" fill="#16a34a"/>
-<circle cx="187.3" cy="525.0" r="4" fill="#16a34a"/>
-<circle cx="284.5" cy="535.0" r="4" fill="#16a34a"/>
-<circle cx="381.8" cy="442.4" r="4" fill="#16a34a"/>
-<circle cx="479.1" cy="474.6" r="4" fill="#16a34a"/>
-<circle cx="576.4" cy="483.9" r="4" fill="#16a34a"/>
-<circle cx="673.6" cy="343.7" r="4" fill="#16a34a"/>
-<circle cx="770.9" cy="353.7" r="4" fill="#16a34a"/>
-<circle cx="868.2" cy="354.2" r="4" fill="#16a34a"/>
-<circle cx="965.5" cy="218.8" r="4" fill="#16a34a"/>
-<circle cx="1062.7" cy="218.9" r="4" fill="#16a34a"/>
-<circle cx="1160.0" cy="229.9" r="4" fill="#16a34a"/>
-<path d="M 420 590 h 28" stroke="#2563eb" stroke-width="3"/>
-<text x="456" y="595" font-size="13" font-family="sans-serif">gaussian</text>
-<path d="M 570 590 h 28" stroke="#dc2626" stroke-width="3"/>
-<text x="606" y="595" font-size="13" font-family="sans-serif">jacobi</text>
-<path d="M 720 590 h 28" stroke="#16a34a" stroke-width="3"/>
-<text x="756" y="595" font-size="13" font-family="sans-serif">gauss_seidel</text>
-<text x="625" y="635" text-anchor="middle" font-size="13" font-family="sans-serif">n and α (median of successful measurements; logarithmic y-axis)</text>
+<text x="700.0" y="34.0" text-anchor="middle" font-size="22" font-family="sans-serif">Solve time by matrix size and diagonal strength</text>
+<text x="700.0" y="655.0" text-anchor="middle" font-size="13" font-family="sans-serif">Median of 3 repeats per seed, then median of 5 seeds; failures included (time in ms)</text>
+<text x="302.5" y="80.0" text-anchor="middle" font-size="16" font-family="sans-serif">α = 1.1</text>
+<path d="M 130 457.6 H 475" stroke="#ddd"/>
+<text x="123.0" y="461.6" text-anchor="end" font-size="11" font-family="sans-serif">10^-1</text>
+<path d="M 130 348.2 H 475" stroke="#ddd"/>
+<text x="123.0" y="352.2" text-anchor="end" font-size="11" font-family="sans-serif">10^0</text>
+<path d="M 130 238.7 H 475" stroke="#ddd"/>
+<text x="123.0" y="242.7" text-anchor="end" font-size="11" font-family="sans-serif">10^1</text>
+<path d="M 130 129.2 H 475" stroke="#ddd"/>
+<text x="123.0" y="133.2" text-anchor="end" font-size="11" font-family="sans-serif">10^2</text>
+<path d="M 130 110 V 510 H 475" fill="none" stroke="#333"/>
+<text x="130.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">50</text>
+<text x="245.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">100</text>
+<text x="360.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">300</text>
+<text x="475.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">1000</text>
+<polyline points="130.0,506.5 245.0,411.2 360.0,276.0 475.0,110.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="130.0" cy="506.5" r="4" fill="#2563eb"/>
+<circle cx="245.0" cy="411.2" r="4" fill="#2563eb"/>
+<circle cx="360.0" cy="276.0" r="4" fill="#2563eb"/>
+<circle cx="475.0" cy="110.0" r="4" fill="#2563eb"/>
+<polyline points="130.0,478.8 245.0,418.8 360.0,339.2 475.0,229.3" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="130.0" cy="478.8" r="4" fill="#dc2626"/>
+<circle cx="245.0" cy="418.8" r="4" fill="#dc2626"/>
+<circle cx="360.0" cy="339.2" r="4" fill="#dc2626"/>
+<circle cx="475.0" cy="229.3" r="4" fill="#dc2626"/>
+<polyline points="130.0,489.2 245.0,430.2 360.0,345.0 475.0,237.5" fill="none" stroke="#16a34a" stroke-width="2"/>
+<circle cx="130.0" cy="489.2" r="4" fill="#16a34a"/>
+<circle cx="245.0" cy="430.2" r="4" fill="#16a34a"/>
+<circle cx="360.0" cy="345.0" r="4" fill="#16a34a"/>
+<circle cx="475.0" cy="237.5" r="4" fill="#16a34a"/>
+<text x="747.5" y="80.0" text-anchor="middle" font-size="16" font-family="sans-serif">α = 2</text>
+<path d="M 575 457.6 H 920" stroke="#ddd"/>
+<text x="568.0" y="461.6" text-anchor="end" font-size="11" font-family="sans-serif">10^-1</text>
+<path d="M 575 348.2 H 920" stroke="#ddd"/>
+<text x="568.0" y="352.2" text-anchor="end" font-size="11" font-family="sans-serif">10^0</text>
+<path d="M 575 238.7 H 920" stroke="#ddd"/>
+<text x="568.0" y="242.7" text-anchor="end" font-size="11" font-family="sans-serif">10^1</text>
+<path d="M 575 129.2 H 920" stroke="#ddd"/>
+<text x="568.0" y="133.2" text-anchor="end" font-size="11" font-family="sans-serif">10^2</text>
+<path d="M 575 110 V 510 H 920" fill="none" stroke="#333"/>
+<text x="575.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">50</text>
+<text x="690.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">100</text>
+<text x="805.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">300</text>
+<text x="920.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">1000</text>
+<polyline points="575.0,506.0 690.0,433.6 805.0,283.4 920.0,110.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="575.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="690.0" cy="433.6" r="4" fill="#2563eb"/>
+<circle cx="805.0" cy="283.4" r="4" fill="#2563eb"/>
+<circle cx="920.0" cy="110.7" r="4" fill="#2563eb"/>
+<polyline points="575.0,488.4 690.0,451.6 805.0,345.4 920.0,237.7" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="575.0" cy="488.4" r="4" fill="#dc2626"/>
+<circle cx="690.0" cy="451.6" r="4" fill="#dc2626"/>
+<circle cx="805.0" cy="345.4" r="4" fill="#dc2626"/>
+<circle cx="920.0" cy="237.7" r="4" fill="#dc2626"/>
+<polyline points="575.0,501.4 690.0,457.9 805.0,353.8 920.0,237.7" fill="none" stroke="#16a34a" stroke-width="2"/>
+<circle cx="575.0" cy="501.4" r="4" fill="#16a34a"/>
+<circle cx="690.0" cy="457.9" r="4" fill="#16a34a"/>
+<circle cx="805.0" cy="353.8" r="4" fill="#16a34a"/>
+<circle cx="920.0" cy="237.7" r="4" fill="#16a34a"/>
+<text x="1192.5" y="80.0" text-anchor="middle" font-size="16" font-family="sans-serif">α = 5</text>
+<path d="M 1020 457.6 H 1365" stroke="#ddd"/>
+<text x="1013.0" y="461.6" text-anchor="end" font-size="11" font-family="sans-serif">10^-1</text>
+<path d="M 1020 348.2 H 1365" stroke="#ddd"/>
+<text x="1013.0" y="352.2" text-anchor="end" font-size="11" font-family="sans-serif">10^0</text>
+<path d="M 1020 238.7 H 1365" stroke="#ddd"/>
+<text x="1013.0" y="242.7" text-anchor="end" font-size="11" font-family="sans-serif">10^1</text>
+<path d="M 1020 129.2 H 1365" stroke="#ddd"/>
+<text x="1013.0" y="133.2" text-anchor="end" font-size="11" font-family="sans-serif">10^2</text>
+<path d="M 1020 110 V 510 H 1365" fill="none" stroke="#333"/>
+<text x="1020.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">50</text>
+<text x="1135.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">100</text>
+<text x="1250.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">300</text>
+<text x="1365.0" y="530.0" text-anchor="middle" font-size="11" font-family="sans-serif">1000</text>
+<polyline points="1020.0,506.1 1135.0,440.9 1250.0,283.9 1365.0,111.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="1020.0" cy="506.1" r="4" fill="#2563eb"/>
+<circle cx="1135.0" cy="440.9" r="4" fill="#2563eb"/>
+<circle cx="1250.0" cy="283.9" r="4" fill="#2563eb"/>
+<circle cx="1365.0" cy="111.4" r="4" fill="#2563eb"/>
+<polyline points="1020.0,501.8 1135.0,458.4 1250.0,354.3 1365.0,247.2" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="1020.0" cy="501.8" r="4" fill="#dc2626"/>
+<circle cx="1135.0" cy="458.4" r="4" fill="#dc2626"/>
+<circle cx="1250.0" cy="354.3" r="4" fill="#dc2626"/>
+<circle cx="1365.0" cy="247.2" r="4" fill="#dc2626"/>
+<polyline points="1020.0,510.0 1135.0,465.9 1250.0,354.3 1365.0,247.1" fill="none" stroke="#16a34a" stroke-width="2"/>
+<circle cx="1020.0" cy="510.0" r="4" fill="#16a34a"/>
+<circle cx="1135.0" cy="465.9" r="4" fill="#16a34a"/>
+<circle cx="1250.0" cy="354.3" r="4" fill="#16a34a"/>
+<circle cx="1365.0" cy="247.1" r="4" fill="#16a34a"/>
+<path d="M 485 580 h 28" stroke="#2563eb" stroke-width="3"/>
+<text x="521.0" y="585.0" text-anchor="start" font-size="13" font-family="sans-serif">gaussian</text>
+<path d="M 645 580 h 28" stroke="#dc2626" stroke-width="3"/>
+<text x="681.0" y="585.0" text-anchor="start" font-size="13" font-family="sans-serif">jacobi</text>
+<path d="M 805 580 h 28" stroke="#16a34a" stroke-width="3"/>
+<text x="841.0" y="585.0" text-anchor="start" font-size="13" font-family="sans-serif">gauss_seidel</text>
 </svg>
