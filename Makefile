@@ -12,6 +12,13 @@ test_solver: test.c $(COMMON) solver.h
 benchmark_runner: benchmark.c $(COMMON) solver.h
 	$(CC) $(CFLAGS) -o $@ benchmark.c $(COMMON) $(LDLIBS)
 
+compare_order: compare_order.c $(COMMON) solver.h
+	$(CC) $(CFLAGS) -o $@ compare_order.c $(COMMON) $(LDLIBS)
+
+.PHONY: compare-order
+compare-order: compare_order
+	./compare_order
+
 .PHONY: test clean
 test: test_solver benchmark_runner
 	./test_solver
@@ -32,6 +39,6 @@ benchmark-report:
 	python3 analyze_benchmark.py results/benchmark.csv results
 
 clean:
-	rm -f demo test_solver benchmark_runner
+	rm -f demo test_solver benchmark_runner compare_order
 
-.PHONY: benchmark benchmark-quick benchmark-report clean test
+.PHONY: benchmark benchmark-quick benchmark-report clean test compare-order

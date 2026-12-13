@@ -1,5 +1,6 @@
 /demo
 /test_solver
 /benchmark_runner
+/compare_order
 /benchmark-quick.csv
 /benchmark-quick.svg

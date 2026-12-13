@@ -58,10 +58,37 @@ static void check_generated(void) {
     }
 }
 
+static void check_row_order(void) {
+    const double original_a[] = {4, 1, 1, 3}, original_b[] = {6, 7};
+    const double swapped_a[] = {1, 3, 4, 1}, swapped_b[] = {7, 6};
+    double x[2];
+    for (Method method = GAUSSIAN; method <= GAUSS_SEIDEL; ++method) {
+        Result original = solve(method, 2, original_a, original_b, x, 1e-8, 30);
+        assert(original.status == SOLVED);
+        assert(relative_residual(2, original_a, original_b, x) <= 1e-8);
+        if (method == GAUSSIAN) {
+            assert(fabs(x[0] - 1.0) < 1e-12 && fabs(x[1] - 2.0) < 1e-12);
+        } else {
+            assert(original.iterations > 0 && original.iterations < 30);
+        }
+
+        Result swapped = solve(method, 2, swapped_a, swapped_b, x, 1e-8, 30);
+        if (method == GAUSSIAN) {
+            assert(swapped.status == SOLVED);
+            assert(fabs(x[0] - 1.0) < 1e-12 && fabs(x[1] - 2.0) < 1e-12);
+            assert(relative_residual(2, swapped_a, swapped_b, x) <= 1e-8);
+        } else {
+            assert(swapped.status == ITERATION_LIMIT && swapped.iterations == 30);
+            assert(relative_residual(2, swapped_a, swapped_b, x) > 1e-8);
+        }
+    }
+}
+
 int main(void) {
     check_example();
     check_edge_cases();
     check_generated();
-    puts("PASS: example, one-step updates, pivoting, failure states and generated inputs");
+    check_row_order();
+    puts("PASS: examples, pivoting, failures, generated inputs and row-order convergence");
     return 0;
 }
